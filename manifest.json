@@ -1,0 +1,25 @@
+{
+  "name": "ZaveriSetu \u2014 Gold & Kundan Super-App",
+  "short_name": "ZaveriSetu",
+  "description": "All-in-One Gold & Kundan Karigar, Seth & Vyapari App",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#131921",
+  "theme_color": "#131921",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
